@@ -4,3 +4,5 @@ SAFE CORE SOC é uma bancada de evidências para formar analistas.O laboratório
 ACESSO É PARTE DA MISSÃO
 
 O SAFE CORE SOC existe para apoiar quem tem vontade de crescer em segurança da informação, mas encontra barreiras de custo, prática ou oportunidade. O objetivo é disponibilizar um treino técnico gratuito e sério, onde estudo se transforma em evidência de habilidade e em um portfólio profissional honesto.
+
+https://www.safecoresec.com.br
