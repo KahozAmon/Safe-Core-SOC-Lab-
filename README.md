@@ -49,6 +49,14 @@ Tudo no SAFE CORE SOC Lab é **simulado e didático**: telemetria sintética, em
 
 Aplicação web moderna em TypeScript, com interface responsiva, autenticação por e-mail e banco de dados para progresso do aluno. O código-fonte da plataforma é mantido em repositório privado; este repositório é a vitrine pública do projeto.
 
+## Documentação
+
+- [Arquitetura](docs/ARQUITETURA.md) — visão de alto nível da plataforma
+- [Cenários e trilhas](docs/CENARIOS-E-TRILHAS.md) — como as missões e trilhas se organizam
+- [Como contribuir](CONTRIBUTING.md)
+- [Segurança](SECURITY.md) — como reportar uma vulnerabilidade
+- [Histórico de mudanças](CHANGELOG.md)
+
 ## Autor
 
 **José Rodrigues dos Santos Neto** — técnico em telecomunicações (CRT-RN), graduado em Gestão da Tecnologia da Informação, especialista em Segurança da Informação e em Engenharia de Redes e Telecomunicações, candidato ao Mestrado em Sistemas de Telecomunicações no PPgEEC/UFRN. Fundador do Safe Core SOC Lab, em Natal/RN.
