@@ -60,7 +60,7 @@ Aplicação web moderna em TypeScript, com interface responsiva, autenticação 
 
 ## Autor
 
-**José Rodrigues dos Santos Neto** — técnico em telecomunicações (CRT-RN), graduado em Gestão da Tecnologia da Informação, especialista em Segurança da Informação e em Engenharia de Redes e Telecomunicações, candidato ao Mestrado em Sistemas de Telecomunicações no PPgEEC/UFRN. Fundador do Safe Core SOC Lab, em Natal/RN.
+**José Rodrigues dos Santos Neto** — técnico em telecomunicações (CRT-RN), Tecnólogo em Gestão da Tecnologia da Informação — FASUL Educacional, especialista em Segurança da Informação e em Engenharia de Redes e Telecomunicações, candidato ao Mestrado em Sistemas de Telecomunicações no PPgEEC/UFRN. Fundador do Safe Core SOC Lab, em Natal/RN.
 
 - Portfólio: https://muse.ai/s/portfolio-wxt718xmxmv2xtxe/Jx_DmGPYTpsq9pJeY2PAyJXdAliYk_WUCXNQsNV9kHw
 - LinkedIn: https://www.linkedin.com/in/joserodriguesdosantosneto
