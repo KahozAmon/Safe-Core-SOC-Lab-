@@ -20,6 +20,12 @@ Formato inspirado em *Keep a Changelog*. Datas no fuso America/Fortaleza.
   construção. O mesmo framework deve funcionar em equipamentos reais e
   em ambiente virtual, para quem pode montar a infraestrutura física e
   para quem não pode.
+- Baseline benigno do laboratório virtual concluído: 101,5 s de tráfego
+  de assinante (ICMP, DNS, UDP e TCP) atravessando a borda CHR, 100
+  fluxos NetFlow v9 pré-CGNAT capturados (399 pacotes, 31.233 bytes),
+  features em 300 janelas deslizantes de 1 s, 5 s e 10 s e 100 eventos
+  reais no formato do painel SOC (score ainda nulo: modelo não
+  treinado). Painel local do Safe Core lendo esses eventos.
 
 ## 2026-12-17
 
