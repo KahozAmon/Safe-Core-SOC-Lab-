@@ -56,6 +56,7 @@ Aplicação web moderna em TypeScript, com interface responsiva, autenticação 
 - [Como contribuir](CONTRIBUTING.md)
 - [Segurança](SECURITY.md) — como reportar uma vulnerabilidade
 - [Histórico de mudanças](CHANGELOG.md)
+- [Licença MIT](LICENSE)
 
 ## Autor
 
@@ -69,3 +70,7 @@ Aplicação web moderna em TypeScript, com interface responsiva, autenticação 
 ---
 
 *SAFE CORE SOC Lab — treino técnico gratuito e sério, onde estudo se transforma em evidência de habilidade.*
+
+## Licença
+
+Este repositório é distribuído sob a [licença MIT](LICENSE) © 2026 José Rodrigues dos Santos Neto.

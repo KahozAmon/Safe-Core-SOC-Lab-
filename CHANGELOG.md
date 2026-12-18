@@ -2,6 +2,12 @@
 
 Formato inspirado em *Keep a Changelog*. Datas no fuso America/Fortaleza.
 
+## 2026-12-17
+
+### Adicionado
+- `LICENSE` MIT em nome de José Rodrigues dos Santos Neto; README passou a
+  linkar e declarar a licença.
+
 ## 2026-12-12
 
 ### Adicionado
