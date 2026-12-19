@@ -23,19 +23,20 @@ parte do projeto de mestrado de José Rodrigues dos Santos Neto
 
 ## Primeiro modelo (18/12/2026)
 
-- Isolation Forest (300 árvores) treinado nas 100 janelas benignas de 5 s
-- Limiar de alerta no percentil 95 do benigno: 0,5908
+- Isolation Forest treinado nas janelas benignas do baseline
+- Limiar de alerta calibrado sobre o tráfego benigno — valor e
+  parâmetros do modelo reservados, fora da documentação pública
 
 ## Ataque controlado no laboratório (18/12/2026)
 
 Rajadas isoladas a partir do assinante virtual (UDP, SYN e DNS),
 capturadas via NetFlow: 29.210 fluxos do assinante.
 
-| Cenário | Janelas de 5 s alertadas | Score médio |
-|---|---|---|
-| Rajada UDP | 25/25 | 0,6556 |
-| Rajada SYN | 25/25 | 0,6263 |
-| Rajada DNS | 25/25 | 0,6256 |
+| Cenário | Janelas de 5 s alertadas |
+|---|---|
+| Rajada UDP | 25/25 |
+| Rajada SYN | 25/25 |
+| Rajada DNS | 25/25 |
 
 Primeiro alerta já na primeira janela completa de cada fase.
 
@@ -50,7 +51,8 @@ e, só depois, mitigação com medição de MTTR.
 
 ## O que fica privado
 
-Código-fonte do Safe Core, imagens da VM, capturas brutas e qualquer
-credencial ou parâmetro ainda não publicado do framework. Esta página
+Código-fonte do Safe Core, imagens da VM, capturas brutas, dataset,
+texto integral do projeto e do memorial, e qualquer credencial,
+limiar ou parâmetro ainda não publicado do framework. Esta página
 traz apenas método e resultados já medidos, sem dados reais de
 provedor ou assinante.
